@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Site — DevCommentor Test</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: #1a1a2e; background: #f8f9fc; line-height: 1.6; }
+
+    .demo-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 40px; background: #fff; border-bottom: 1px solid #e5e7eb;
+    }
+    .demo-nav .logo { font-weight: 700; font-size: 20px; color: #7C3AED; }
+    .demo-nav ul { display: flex; gap: 24px; list-style: none; }
+    .demo-nav a { text-decoration: none; color: #4b5563; font-weight: 500; font-size: 14px; }
+    .demo-nav a:hover { color: #7C3AED; }
+
+    .hero {
+      display: flex; align-items: center; gap: 60px;
+      max-width: 1100px; margin: 60px auto; padding: 0 40px;
+    }
+    .hero-text { flex: 1; }
+    .hero-text h1 { font-size: 42px; font-weight: 700; line-height: 1.2; margin-bottom: 16px; }
+    .hero-text h1 span { color: #7C3AED; }
+    .hero-text p { font-size: 17px; color: #6b7280; margin-bottom: 28px; }
+    .hero-text .btn {
+      display: inline-block; padding: 12px 28px; background: linear-gradient(135deg, #7C3AED, #a855f7);
+      color: #fff; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .hero-text .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124,58,237,0.3); }
+    .hero-img { flex: 1; text-align: right; }
+    .hero-img img { width: 100%; max-width: 440px; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
+
+    .features {
+      max-width: 1100px; margin: 80px auto; padding: 0 40px;
+    }
+    .features h2 { text-align: center; font-size: 28px; margin-bottom: 40px; }
+    .features-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+    }
+    .feature-card {
+      background: #fff; border-radius: 14px; padding: 28px;
+      border: 1px solid #e5e7eb; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .feature-card .icon { width: 44px; height: 44px; background: linear-gradient(135deg, #7C3AED20, #a855f720); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 17px; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: #6b7280; }
+
+    .contact {
+      max-width: 600px; margin: 80px auto; padding: 0 40px;
+    }
+    .contact h2 { font-size: 28px; margin-bottom: 24px; text-align: center; }
+    .contact form { background: #fff; padding: 32px; border-radius: 14px; border: 1px solid #e5e7eb; }
+    .contact label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #374151; }
+    .contact input, .contact textarea {
+      width: 100%; padding: 10px 14px; border: 1px solid #d1d5db; border-radius: 8px;
+      font-size: 14px; font-family: inherit; margin-bottom: 16px; transition: border-color 0.2s;
+    }
+    .contact input:focus, .contact textarea:focus { outline: none; border-color: #7C3AED; }
+    .contact textarea { resize: vertical; min-height: 100px; }
+    .contact button {
+      width: 100%; padding: 12px; background: linear-gradient(135deg, #7C3AED, #a855f7);
+      color: #fff; border: none; border-radius: 10px; font-weight: 600; font-size: 15px;
+      cursor: pointer; transition: transform 0.2s;
+    }
+    .contact button:hover { transform: translateY(-1px); }
+
+    .footer {
+      text-align: center; padding: 40px; color: #9ca3af; font-size: 13px;
+      border-top: 1px solid #e5e7eb; margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="demo-nav">
+    <div class="logo">AcmeCo</div>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#">Pricing</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Build <span>Better Products</span> Faster</h1>
+      <p>A modern platform for teams who ship fast. Streamline your workflow, collaborate in real-time, and deliver exceptional results.</p>
+      <a href="#" class="btn">Get Started Free →</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="Team working" />
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Everything You Need</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="icon">⚡</div>
+        <h3>Lightning Fast</h3>
+        <p>Optimized performance ensures your team stays productive without waiting.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🔒</div>
+        <h3>Secure by Default</h3>
+        <p>Enterprise-grade security with end-to-end encryption and SOC 2 compliance.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🔄</div>
+        <h3>Real-Time Sync</h3>
+        <p>Collaborate seamlessly with instant updates across all your devices.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">📊</div>
+        <h3>Analytics</h3>
+        <p>Deep insights into your workflow with customizable dashboards and reports.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🔌</div>
+        <h3>Integrations</h3>
+        <p>Connect with 200+ tools your team already uses, from Slack to Jira.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🎨</div>
+        <h3>Customizable</h3>
+        <p>Tailor every aspect to match your brand and workflow preferences.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get In Touch</h2>
+    <form onsubmit="event.preventDefault()">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="John Doe" />
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="john@example.com" />
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Tell us about your project..."></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    &copy; 2026 AcmeCo. All rights reserved. This is a demo page for DevCommentor testing.
+  </footer>
+
+  <!-- ============================================= -->
+  <!-- DevCommentor: Comment/uncomment to toggle      -->
+  <!-- ============================================= -->
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
