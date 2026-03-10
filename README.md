@@ -6,7 +6,18 @@ Drop-in client feedback widget. **One file to copy. One line of code.**
 
 ## How to Use
 
-### Step 1: Build (one time)
+### Option A: Curl it (fastest)
+
+```bash
+# Download the built widget directly — no clone, no build needed
+curl -L https://github.com/lockboxpm/devClientCommentor/releases/latest/download/dev-commentor.js -o dev-commentor.js
+```
+
+Then copy `dev-commentor.js` into your project and add the script tag (Step 3 below).
+
+### Option B: Build from source
+
+#### Step 1: Build (one time)
 
 ```bash
 cd ~/Projects/devClientCommentor
